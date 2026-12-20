@@ -1,0 +1,22 @@
+# Local-first chronicle data — never commit locations, voices or exports
+*.local.json
+*-export.json
+exports/
+chronicle/
+field-notes/
+photos/
+audio/
+*.gpx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.env
+.env.*
